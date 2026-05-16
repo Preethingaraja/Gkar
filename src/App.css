@@ -1,0 +1,14 @@
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Page specific styles */
+.page-container {
+  padding: 1.5rem 0 4rem;
+}
